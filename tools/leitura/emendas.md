@@ -7,7 +7,7 @@ Siga `tools/leitura/instrucoes.md` (formato, regras, entrega), com estas diferen
   O texto que a emenda insere na Constituição já foi analisado e não está no lote.
 - `refs` pode apontar para ids da Constituição (`CF:…`, `ADCT:…`) ou de emendas, desde que existam em `build/lotes/*.txt`.
 - Contexto: a emenda inteira está em `../leis/federal/emendas-constitucionais/<ano>/emc-<n>-<data>.md`
-  (EC 140-142: `fontes/Emenda Constitucional nº <n>.html`). A Constituição vigente está em `build/lotes/L*.txt`.
+  (EC 140-142: `fontes/emendas/Emenda Constitucional nº <n>.html`). A Constituição vigente está em `build/lotes/L*.txt`.
 - Leia `build/notas_emendas.txt` ANTES: revogações e alterações posteriores, e remissões que um programa não resolveu.
 
 ## Erros

@@ -91,7 +91,7 @@ def fontes():
         if m and m[3] >= "1992":
             sigla = ("EC" if m[1] == "emc" else "ECR") + m[2]
             out[sigla] = (m[3], "repositorio", c, linhas_md)
-    for c in glob.glob(os.path.join(RAIZ, "fontes", "Emenda Constitucional*.html")):
+    for c in glob.glob(os.path.join(RAIZ, "fontes", "emendas", "Emenda Constitucional*.html")):
         sigla = "EC" + re.search(r"(\d+)\.html$", c)[1]
         if sigla not in out:
             out[sigla] = ("", "planalto", c, linhas_html)

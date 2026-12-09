@@ -24,12 +24,13 @@ LOGICA = ("contradiction", "gap", "impossibleRule", "ambiguity", "wrongReference
 REF = ("refToInactive", "danglingRef")
 c = collections.Counter(e["evidence"] for e in erros)
 vig = sum(not d["revogado"] for d in disp)
+trat = sum(bool(d["texto"].strip(" .;:")) for d in json.load(open(os.path.join(RAIZ, "build/tratados_disp.json"))))
 emc = sum(not d["revogado"] for d in json.load(open(os.path.join(RAIZ, "build/emendas_disp.json"))))
 texto = [
     "# CF88 verificada em Lean (8/12/2026)", "",
     "Texto: `fontes/Constituição.html` (Planalto, compilado até a EC 142). Método e núcleo adaptados de",
     "[lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) (CC0).", "",
-    f"{vig} dispositivos em vigor na Constituição e {emc} regras próprias das emendas (1 a 142 e 6 de revisão); "
+    f"{vig} dispositivos em vigor na Constituição e {emc} regras próprias das emendas (1 a 142 e 6 de revisão) e {trat} nos três tratados com força de emenda; "
     f"{len(erros)} erros registrados: {c['provado']} provados, "
     f"{c['modelo']} por modelo e {c['leitura']} por leitura.", "",
     "- **provado**: o núcleo do Lean confirma, pela estrutura, que o alvo citado não existe ou não vigora.",
@@ -54,7 +55,8 @@ texto = [
     "- Cada dispositivo teve uma só primeira leitura; a segunda revisa só o que foi apontado.",
     "- Leis, regimentos e decisões do STF não foram considerados e podem resolver vários pontos.",
     "- A conversão do HTML é feita em Python e não é provada.",
-    "- Ficaram fora os tratados com força de emenda (art. 5º, § 3º).",
+    "- Tratados com força de emenda: texto extraído dos PDFs do decreto de promulgação; preâmbulos fora.",
+    "  A comparação com o decreto legislativo só foi possível onde ele traz o tratado (não no de racismo).",
     "- As regras próprias das emendas vêm de conversão automática (github.com/ctresb/leis; EC 140-142 do",
     "  Planalto); nelas não se procurou pontuação nem grafia, e suas remissões não são provadas em Lean.",
     "- Alterações de uma emenda por outra foram registradas à mão em `data/emendas_alteracoes.json`.",

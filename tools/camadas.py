@@ -65,6 +65,7 @@ def jsonl(padrao):
 def main():
     disp = json.load(open(os.path.join(RAIZ, "build/cf88.json")))["dispositivos"]
     disp += json.load(open(os.path.join(RAIZ, "build/emendas_disp.json")))  # regras próprias das emendas
+    disp += json.load(open(os.path.join(RAIZ, "build/tratados_disp.json")))  # tratados com força de emenda
     por_id = {d["k"]: d for d in disp}
     secs, pos = {}, {}
     for d in disp:

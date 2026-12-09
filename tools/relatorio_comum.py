@@ -21,6 +21,9 @@ def romano(n):
     return r
 
 
+TRATADO = {"TD": "Conv. Deficiência", "TDP": "Prot. Deficiência", "TM": "Marraqueche", "TR": "Conv. Racismo"}
+
+
 def nome(k):
     """CF:29-A/i2 -> art. 29-A, II"""
     corpo, resto = k.split(":")
@@ -30,11 +33,15 @@ def nome(k):
         v = x[1:]
         if x[0] == "p":
             out += ", par. único" if v == "u" else f", § {v}"
+        elif x[0] == "u":
+            out += f", par. {v}"
         elif x[0] == "i":
             n, _, letra = v.partition("-")
             out += f", {romano(int(n))}" + (f"-{letra}" if letra else "")
         else:
             out += f', "{v}"'
+    if corpo in TRATADO:
+        return f"{TRATADO[corpo]}, {out}"
     if corpo.startswith("ECR"):
         return f"ECR {corpo[3:]}, {out}"
     if corpo.startswith("EC"):

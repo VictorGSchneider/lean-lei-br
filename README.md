@@ -1,9 +1,9 @@
 # lean-lei-br: leis brasileiras verificadas em Lean
 
-Começando pela Constituição de 1988: o texto em vigor e as regras próprias das emendas (1 a 142 e as 6 de revisão)
-são convertidos para [Lean 4](https://lean-lang.org), com a estrutura, as remissões, as regras e os erros encontrados.
+Começando pela Constituição de 1988: o texto em vigor e as regras próprias das emendas (1 a 142 e as 6 de revisão), e os três tratados com
+força de emenda, são convertidos para [Lean 4](https://lean-lang.org), com a estrutura, as remissões, as regras e os erros encontrados.
 
-**84 erros registrados** (4 de gravidade alta, 28 média, 52 baixa).
+**90 erros registrados** (4 de gravidade alta, 33 média, 53 baixa).
 Veja o [relatório](RELATORIO.md) ou baixe [`results/index.html`](results/index.html) e abra no navegador.
 
 ## Leia antes de citar
@@ -12,14 +12,14 @@ Veja o [relatório](RELATORIO.md) ou baixe [`results/index.html`](results/index.
 |---|---|---|
 | provado | 11 | o núcleo do Lean confirma que o dispositivo citado não existe ou não vigora |
 | modelo | 5 | um cenário formalizado é provado; chamá-lo de erro é interpretação |
-| leitura | 68 | apontado e conferido por modelos de linguagem (Claude), **sem prova** |
+| leitura | 74 | apontado e conferido por modelos de linguagem (Claude), **sem prova** |
 
 O projeto foi feito com assistência de IA. Os achados não passaram por revisão de jurista, não consideram leis,
 regimentos ou decisões do STF, e **não são parecer jurídico**. A conversão do texto oficial não é provada.
 
 ## Rodar
 
-Precisa de [elan](https://github.com/leanprover/elan), Python 3 e, ao lado desta pasta, o texto das emendas:
+Precisa de [elan](https://github.com/leanprover/elan), Python 3, `pdftotext` (poppler) e, ao lado desta pasta, o texto das emendas:
 
     git clone --depth 1 --filter=blob:none --sparse https://github.com/ctresb/leis.git ../leis
     git -C ../leis sparse-checkout set federal/emendas-constitucionais
@@ -29,7 +29,7 @@ Não usa agentes: refaz tudo a partir das fontes e das leituras guardadas em `da
 
 ## Pastas
 
-- `fontes/`: páginas do Planalto (atos oficiais, sem proteção autoral: Lei 9.610/98, art. 8º, IV)
+- `fontes/` (a Constituição, `emendas/` e `tratados/`): documentos do Planalto (atos oficiais, sem proteção autoral: Lei 9.610/98, art. 8º, IV)
 - `data/`: leituras, revisões e lista de erros
 - `Lei/`: o Lean (`Kernel/` e `CF88/`)
 - `tools/`: conversão e geração

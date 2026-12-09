@@ -22,6 +22,10 @@ BASE = {"provado": "proved", "modelo": "model", "leitura": "reading"}
 def url(k):
     corpo, resto = k.split(":")
     base = "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/"
+    decretos = {"TD": "_ato2007-2010/2009/decreto/d6949", "TDP": "_ato2007-2010/2009/decreto/d6949",
+                "TM": "_ato2015-2018/2018/decreto/d9522", "TR": "_ato2019-2022/2022/decreto/d10932"}
+    if corpo in decretos:
+        return f"https://www.planalto.gov.br/ccivil_03/{decretos[corpo]}.htm"
     if corpo.startswith("ECR"):
         return base + f"revisao/emr{corpo[3:]}.htm"
     if corpo.startswith("EC"):

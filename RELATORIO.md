@@ -3,7 +3,7 @@
 Texto: `fontes/Constituição.html` (Planalto, compilado até a EC 142). Método e núcleo adaptados de
 [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) (CC0).
 
-3386 dispositivos em vigor na Constituição e 1204 regras próprias das emendas (1 a 142 e 6 de revisão); 84 erros registrados: 11 provados, 5 por modelo e 68 por leitura.
+3386 dispositivos em vigor na Constituição e 1204 regras próprias das emendas (1 a 142 e 6 de revisão) e 433 nos três tratados com força de emenda; 90 erros registrados: 11 provados, 5 por modelo e 74 por leitura.
 
 - **provado**: o núcleo do Lean confirma, pela estrutura, que o alvo citado não existe ou não vigora.
 - **modelo**: um cenário formalizado foi provado em Lean; que o cenário seja um erro é leitura.
@@ -37,6 +37,7 @@ Texto: `fontes/Constituição.html` (Planalto, compilado até a EC 142). Método
 | media | art. 195, § 19 | remissão errada | leitura | O art. 100, § 15, só trata de regime especial para precatórios de Estados, Distrito Federal e Municípios, de modo que excluir valores da receita corrente líquida da União não produz efeito ali. |
 | baixa | EC 52, art. 2 | regra impossível | leitura | A emenda de 8 de março de 2006 manda aplicar-se a eleições que 'ocorrerão' em 2002, o que é impossível; é regra de vigência já esgotada. |
 | baixa | art. 45, par. único (ADCT) | remissão errada | leitura | O § 1º vigente do art. 177 apenas autoriza contratar; a vedação estava na redação original, que aparece riscada no HTML, e a remissão ficou sem objeto. |
+| baixa | Marraqueche, art. 22, par. 11 | contradição | leitura | Conferido no PDF do DL 261: falta o trecho entre 'cria quaisquer' e 'de seus dispositivos', suprimindo a ressalva sobre ratificar ou cumprir o WCT e deixando a frase sem sentido. O decreto de promulgação traz o texto completo. |
 
 ## Remissões a texto que não vigora
 
@@ -58,10 +59,10 @@ Texto: `fontes/Constituição.html` (Planalto, compilado até a EC 142). Método
 
 Lista completa, com filtros, em `results/index.html`.
 
-- palavra errada: 25
+- palavra errada: 27
 - pontuação: 16
-- falta palavra: 6
-- sobra palavra: 2
+- falta palavra: 8
+- sobra palavra: 3
 
 ## As quatro camadas
 
@@ -81,7 +82,8 @@ O **conteúdo** das regras (quem deve o quê) é leitura, não prova.
 - Cada dispositivo teve uma só primeira leitura; a segunda revisa só o que foi apontado.
 - Leis, regimentos e decisões do STF não foram considerados e podem resolver vários pontos.
 - A conversão do HTML é feita em Python e não é provada.
-- Ficaram fora os tratados com força de emenda (art. 5º, § 3º).
+- Tratados com força de emenda: texto extraído dos PDFs do decreto de promulgação; preâmbulos fora.
+  A comparação com o decreto legislativo só foi possível onde ele traz o tratado (não no de racismo).
 - As regras próprias das emendas vêm de conversão automática (github.com/ctresb/leis; EC 140-142 do
   Planalto); nelas não se procurou pontuação nem grafia, e suas remissões não são provadas em Lean.
 - Alterações de uma emenda por outra foram registradas à mão em `data/emendas_alteracoes.json`.
