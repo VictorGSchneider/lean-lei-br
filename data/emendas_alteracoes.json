@@ -1,0 +1,19 @@
+[
+ {"alvo": "EC3:2/p4", "efeito": "revogado", "por": "ECR1, art. 2"},
+ {"alvo": "EC20:8", "efeito": "revogado", "por": "EC41, art. 10"},
+ {"alvo": "EC20:10", "efeito": "revogado", "por": "EC41, art. 10"},
+ {"alvo": "EC20:9", "efeito": "revogado para a União; nos Estados, DF e Municípios só após lei local (EC103, art. 36, II)", "por": "EC103, art. 35, II"},
+ {"alvo": "EC20:13", "efeito": "revogado para a União; nos Estados, DF e Municípios só após lei local (EC103, art. 36, II)", "por": "EC103, art. 35, II"},
+ {"alvo": "EC20:15", "efeito": "revogado para a União; nos Estados, DF e Municípios só após lei local (EC103, art. 36, II)", "por": "EC103, art. 35, II"},
+ {"alvo": "EC41:2", "efeito": "revogado para a União; nos Estados, DF e Municípios só após lei local (EC103, art. 36, II)", "por": "EC103, art. 35, III"},
+ {"alvo": "EC41:6", "efeito": "revogado para a União; nos Estados, DF e Municípios só após lei local (EC103, art. 36, II)", "por": "EC103, art. 35, III"},
+ {"alvo": "EC41:6/pu", "efeito": "revogado", "por": "EC47, art. 5"},
+ {"alvo": "EC47:3", "efeito": "revogado para a União; nos Estados, DF e Municípios só após lei local (EC103, art. 36, II)", "por": "EC103, art. 35, IV"},
+ {"alvo": "EC86:2", "efeito": "revogado", "por": "EC95, art. 3"},
+ {"alvo": "EC19:31", "efeito": "redação substituída (ler o texto citado na emenda alteradora)", "por": "EC79, art. 1; EC98, art. 1"},
+ {"alvo": "EC41:6-A", "efeito": "acrescentado (ler o texto citado)", "por": "EC70, art. 1"},
+ {"alvo": "EC109:4", "efeito": "§ 2º, IV, com nova redação (ler o texto citado)", "por": "EC121, art. 1"},
+ {"alvo": "EC109:5", "efeito": "alterado (ler o texto citado)", "por": "EC127, art. 3"},
+ {"alvo": "EC113:3", "efeito": "redação substituída (ler o texto citado)", "por": "EC136, art. 3"},
+ {"alvo": "EC113:4", "efeito": "§§ 5º e 6º acrescentados (ler o texto citado)", "por": "EC114, art. 3"}
+]

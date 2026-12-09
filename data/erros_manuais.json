@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "contradiction",
+  "site": "CF:29-A/i2",
+  "quote": "entre 100.000",
+  "why": "Município com exatamente 100.000 habitantes cai nos incisos I (7%) e II (6%).",
+  "theorem": "CF88.dois_tetos"
+ },
+ {
+  "kind": "gap",
+  "site": "CF:29-A/i6",
+  "quote": "acima de 8.000.001",
+  "why": "Município com 8.000.001 habitantes não cai em nenhum inciso.",
+  "theorem": "CF88.nenhum_teto"
+ },
+ {
+  "kind": "missingWord",
+  "site": "CF:29/i4/ao",
+  "quote": "nos Municípios de 1.350.000",
+  "why": "Falta 'mais de': 1.350.000 habitantes cai nas alíneas n e o.",
+  "theorem": "CF88.defeito_29IV"
+ },
+ {
+  "kind": "impossibleRule",
+  "site": "CF:81/p2",
+  "quote": "completar o período de seus antecessores",
+  "why": "Última vaga nos 30 dias finais: a eleição indireta cai depois do fim do período a completar.",
+  "theorem": "CF88.Sucessao.vaga_no_ultimo_mes"
+ },
+ {
+  "kind": "ambiguity",
+  "site": "CF:77/p3",
+  "quote": "em até vinte dias após a proclamação",
+  "why": "O caput fixa o 2º turno 21 ou 28 dias após o 1º; só cabe no prazo se a proclamação demorar.",
+  "theorem": "CF88.Sucessao.turnos_distam_mais_de_20"
+ },
+ {
+  "kind": "gap",
+  "site": "CF:77/p3",
+  "quote": "maioria dos votos válidos",
+  "why": "Empate exato no segundo turno não elege ninguém.",
+  "theorem": "CF88.Sucessao.empate_no_segundo_turno"
+ },
+ {
+  "kind": "contradiction",
+  "site": "CF:66/p3",
+  "quote": "Decorrido o prazo de quinze dias",
+  "why": "§ 1º dá quinze dias úteis para vetar; lido ao pé da letra, o § 3º sanciona antes de o prazo acabar.",
+  "theorem": "CF88.Legislativo.sancao_e_veto_ao_mesmo_tempo"
+ },
+ {
+  "kind": "ambiguity",
+  "site": "CF:62/p7",
+  "quote": "no prazo de sessenta dias, contado de sua publicação",
+  "why": "O § 4º suspende o prazo no recesso; o § 7º conta da publicação.",
+  "theorem": "CF88.Legislativo.duas_datas_para_prorrogar"
+ },
+ {
+  "kind": "ambiguity",
+  "site": "CF:66/p4",
+  "quote": "maioria absoluta dos Deputados e Senadores",
+  "why": "Não diz se a maioria é somada ou em cada Casa.",
+  "theorem": "CF88.Legislativo.leituras_divergem"
+ },
+ {
+  "kind": "gap",
+  "site": "CF:66/p7",
+  "quote": "caberá ao Vice-Presidente do Senado fazê-lo",
+  "why": "Se este também se omitir, não há próximo.",
+  "theorem": "CF88.Legislativo.fim_da_fila"
+ }
+]

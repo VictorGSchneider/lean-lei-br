@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erros na Constituição de 1988</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.5 system-ui,sans-serif;max-width:60rem;margin:0 auto;padding:1.5rem}
+h1{font-size:1.4rem;margin:0 0 .3rem}
+.filtros{display:flex;gap:.5rem;flex-wrap:wrap;position:sticky;top:0;background:Canvas;padding:.7rem 0;border-bottom:1px solid #8885}
+select,input{font:inherit;padding:.3rem}input{flex:1;min-width:12rem}
+article{padding:.8rem 0;border-bottom:1px solid #8883}
+.meta{font-size:.85rem;opacity:.75}
+blockquote{margin:.3rem 0;padding-left:.7rem;border-left:3px solid #8886}
+.alta{color:#c0392b;font-weight:600}.media{color:#b9770e;font-weight:600}
+</style>
+<h1>Erros na Constituição de 1988</h1>
+<p>Só os marcados <b>provado</b> têm prova do erro em Lean. <b>Modelo</b>: o cenário é provado, chamá-lo de erro é
+interpretação. <b>Leitura</b>: apontado e conferido por agentes, sem prova. Não é parecer jurídico.</p>
+<div class="filtros">
+<select id="g" aria-label="gravidade"><option value="">toda gravidade</option></select>
+<select id="t" aria-label="tipo"><option value="">todo tipo</option></select>
+<select id="b" aria-label="prova"><option value="">toda prova</option></select>
+<input id="q" type="search" placeholder="buscar artigo ou palavra" aria-label="buscar">
+</div>
+<p id="n" class="meta" aria-live="polite"></p>
+<main id="lista"></main>
+<script>
+const D = /*DADOS*/null;
+const G = {alta:"alta", media:"média", baixa:"baixa"}, B = {proved:"provado", model:"modelo", reading:"leitura"};
+const $ = id => document.getElementById(id);
+const el = (tag, texto, classe) => { const e = document.createElement(tag); if (texto) e.textContent = texto; if (classe) e.className = classe; return e; };
+function opcoes(sel, campo, rotulos) {
+  for (const v of Object.keys(rotulos)) if (D.erros.some(x => x[campo] === v)) sel.append(new Option(rotulos[v], v));
+}
+opcoes($("g"), "severity", G); opcoes($("t"), "kind", D.tipos); opcoes($("b"), "basis", B);
+const norm = s => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+function desenha() {
+  const q = norm($("q").value);
+  const vis = D.erros.filter(x => (!$("g").value || x.severity === $("g").value) && (!$("t").value || x.kind === $("t").value)
+    && (!$("b").value || x.basis === $("b").value) && norm(x.citation + " " + x.words + " " + x.explanation).includes(q));
+  $("n").textContent = `${vis.length} de ${D.erros.length}`;
+  $("lista").replaceChildren(...vis.map(x => {
+    const a = el("article"), h = el("div"), link = el("a", x.citation);
+    link.href = x.official_url; link.target = "_blank"; link.rel = "noopener";
+    h.append(link, el("span", " · " + D.tipos[x.kind] + " · " + B[x.basis] + " · ", "meta"), el("span", G[x.severity] || "sem nota", x.severity));
+    a.append(h, el("blockquote", x.words), el("div", x.explanation));
+    return a;
+  }));
+}
+for (const id of ["g", "t", "b", "q"]) $(id).addEventListener("input", desenha);
+desenha();
+</script>
+</html>

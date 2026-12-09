@@ -1,0 +1,10 @@
+name = "lean-na-lei-brasileira"
+defaultTargets = ["Lei", "relatorio"]
+
+[[lean_lib]]
+name = "Lei"
+globs = ["Lei.+"]
+
+[[lean_exe]]
+name = "relatorio"
+root = "Main"
