@@ -35,6 +35,11 @@ Não usa agentes: refaz tudo a partir das fontes e das leituras guardadas em `da
 - `tools/`: conversão e geração
 - `results/`: CSV, JSON, SQLite e página navegável
 
+## Licença
+
+[CC0 1.0](LICENSE) (domínio público), a mesma do lean-us-law. Os atos oficiais em `fontes/` já não têm
+proteção autoral.
+
 ## Créditos
 
 - Método e parte do núcleo em Lean: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) (CC0-1.0),
