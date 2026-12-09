@@ -1,16 +1,14 @@
 #!/usr/bin/env bash
-# Refaz tudo: extrai o texto, gera o Lean, prova os teoremas e escreve SAIDA.md.
+# Refaz tudo a partir de fontes/ e data/: extrai, gera o Lean, prova e escreve o relatório.
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p build
-python3 -I tools/extrair.py "fontes/Constituição.html" build/cf88.json
-python3 -I tools/gerar.py build/cf88.json CF88
-python3 -I tools/emendas.py
-python3 -I tools/tratados.py
-python3 -I tools/camadas.py
+python3 -I tools/extrair/constituicao.py "fontes/Constituição.html" build/cf88.json
+python3 -I tools/extrair/emendas.py
+python3 -I tools/extrair/tratados.py
+python3 -I tools/gerar/camadas.py
 export PATH="$HOME/.elan/bin:$PATH"
 tools/audit.sh
 lake build
-lake exe relatorio
-python3 -I tools/relatorio.py
-python3 -I tools/exportar.py
+python3 -I tools/gerar/relatorio.py
+python3 -I tools/gerar/exportar.py

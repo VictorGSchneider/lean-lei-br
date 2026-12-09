@@ -2,7 +2,7 @@
 
 Siga `tools/leitura/revisao.md` (tente REFUTAR; na dúvida, rejeite), com estas diferenças.
 
-- Alegações em `build/pendentes_emendas.jsonl`; saída em `data/revisoes/E.jsonl`.
+- Alegações em `build/pendentes_emendas.jsonl`; saída em `data/revisoes/emendas/E.jsonl`.
 - Contexto: a emenda inteira em `../leis/federal/emendas-constitucionais/<ano>/emc-<n>-<data>.md`
   (EC 140-142: `fontes/emendas/Emenda Constitucional nº <n>.html`); Constituição vigente em `build/lotes/L*.txt`;
   revogações e alterações posteriores em `build/notas_emendas.txt`.

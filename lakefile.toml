@@ -1,10 +1,6 @@
-name = "lean-na-lei-brasileira"
-defaultTargets = ["Lei", "relatorio"]
+name = "lean-lei-br"
+defaultTargets = ["Lei"]
 
 [[lean_lib]]
 name = "Lei"
 globs = ["Lei.+"]
-
-[[lean_exe]]
-name = "relatorio"
-root = "Main"

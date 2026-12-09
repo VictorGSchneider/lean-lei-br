@@ -3,7 +3,7 @@
 Siga `tools/leitura/instrucoes.md` (formato, regras, entrega), com estas diferenças.
 
 - Lotes: `build/lotes/T0.txt` (Convenção `TD` e Protocolo `TDP` das Pessoas com Deficiência) e `T1.txt`
-  (Marraqueche `TM`, Convenção contra o Racismo `TR`). Saída em `data/leituras/TN.jsonl`.
+  (Marraqueche `TM`, Convenção contra o Racismo `TR`). Saída em `data/leituras/tratados/TN.jsonl`.
   `TD:4/p1/aa` = Artigo 4, parágrafo 1, alínea a; `uN` = N-ésimo parágrafo sem número.
 - Linhas que são só nome de seção ou título: `"rules":[]`. Preâmbulos não estão no lote.
 - Constituição vigente em `build/lotes/L*.txt`. PDFs em `fontes/tratados/` (use `pdftotext -layout`).

@@ -2,7 +2,7 @@
 
 Siga `tools/leitura/instrucoes.md` (formato, regras, entrega), com estas diferenças.
 
-- Lote em `build/lotes/EN.txt`; saída em `data/leituras/EN.jsonl`. Ids `EC103:4/p1` = emenda 103, art. 4, § 1º;
+- Lote em `build/lotes/EN.txt`; saída em `data/leituras/emendas/EN.jsonl`. Ids `EC103:4/p1` = emenda 103, art. 4, § 1º;
   `ECR` = emenda de revisão. São as regras que ficam SÓ na emenda (transição, vigência, exceções).
   O texto que a emenda insere na Constituição já foi analisado e não está no lote.
 - `refs` pode apontar para ids da Constituição (`CF:…`, `ADCT:…`) ou de emendas, desde que existam em `build/lotes/*.txt`.

@@ -4,7 +4,7 @@ Começando pela Constituição de 1988: o texto em vigor e as regras próprias d
 força de emenda, são convertidos para [Lean 4](https://lean-lang.org), com a estrutura, as remissões, as regras e os erros encontrados.
 
 **90 erros registrados** (4 de gravidade alta, 33 média, 53 baixa).
-Veja o [relatório](RELATORIO.md) ou baixe [`results/index.html`](results/index.html) e abra no navegador.
+Veja o [relatório](RELATORIO.md) ou baixe [`resultados/index.html`](resultados/index.html) e abra no navegador.
 
 ## Leia antes de citar
 
@@ -29,11 +29,16 @@ Não usa agentes: refaz tudo a partir das fontes e das leituras guardadas em `da
 
 ## Pastas
 
-- `fontes/` (a Constituição, `emendas/` e `tratados/`): documentos do Planalto (atos oficiais, sem proteção autoral: Lei 9.610/98, art. 8º, IV)
-- `data/`: leituras, revisões e lista de erros
-- `Lei/`: o Lean (`Kernel/` e `CF88/`)
-- `tools/`: conversão e geração
-- `results/`: CSV, JSON, SQLite e página navegável
+    fontes/           documentos do Planalto: a Constituição, emendas/ e tratados/
+                      (atos oficiais, sem proteção autoral: Lei 9.610/98, art. 8º, IV)
+    data/             leituras/ e revisoes/ dos modelos de linguagem, e a lista de erros
+    Lei/Kernel/       tipos e verificações em Lean
+    Lei/CF88/Modelos/ teoremas escritos à mão (faixas, sucessão, processo legislativo)
+    Lei/CF88/Gerado/  estrutura, remissões, regras e erros, gerados (não editar)
+    tools/extrair/    texto das fontes -> dispositivos
+    tools/gerar/      dispositivos e leituras -> Lean, relatório e resultados
+    tools/leitura/    instruções dadas aos agentes e preparo dos lotes
+    resultados/       CSV, JSON, SQLite e página navegável
 
 ## Licença
 
