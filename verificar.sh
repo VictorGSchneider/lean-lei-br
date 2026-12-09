@@ -12,3 +12,4 @@ tools/audit.sh
 lake build
 python3 -I tools/gerar/relatorio.py
 python3 -I tools/gerar/exportar.py
+python3 -I tools/gerar/painel.py

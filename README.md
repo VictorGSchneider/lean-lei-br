@@ -3,7 +3,28 @@
 Começando pela Constituição de 1988: o texto em vigor e as regras próprias das emendas (1 a 142 e as 6 de revisão), e os três tratados com
 força de emenda, são convertidos para [Lean 4](https://lean-lang.org), com a estrutura, as remissões, as regras e os erros encontrados.
 
-**90 erros registrados** (4 de gravidade alta, 33 média, 53 baixa).
+<!-- painel:inicio (gerado por tools/gerar/painel.py) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="painel/escuro.svg">
+  <img alt="Quadro de progresso: 5.017 dispositivos lidos, 90 erros registrados" src="painel/claro.svg">
+</picture>
+
+<details><summary>Os mesmos números em tabela</summary>
+
+| Corpo | Lidos | Total |
+|---|---:|---:|
+| Constituição | 3.380 | 3.380 dispositivos |
+| Emendas (regras próprias) | 1.204 | 1.204 dispositivos |
+| Tratados com força de emenda | 433 | 433 dispositivos |
+| Leis complementares | 0 | 239 leis |
+| Leis ordinárias | 0 | 16.784 leis |
+| Decretos-lei | 0 | 12.376 leis |
+
+5.167 regras; 90 erros (4 de gravidade alta, 33 média, 53 baixa).
+
+</details>
+<!-- painel:fim -->
+
 Veja o [relatório](RELATORIO.md) ou baixe [`resultados/index.html`](resultados/index.html) e abra no navegador.
 
 ## Leia antes de citar
@@ -39,6 +60,7 @@ Não usa agentes: refaz tudo a partir das fontes e das leituras guardadas em `da
     tools/gerar/      dispositivos e leituras -> Lean, relatório e resultados
     tools/leitura/    instruções dadas aos agentes e preparo dos lotes
     resultados/       CSV, JSON, SQLite e página navegável
+    painel/           o quadro acima, refeito a cada ./verificar.sh
 
 ## Licença
 
